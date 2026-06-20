@@ -42,12 +42,12 @@
   .wrap{max-width:980px;margin:0 auto;padding:0 22px}
   .tag{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--green)}
 
-  /* controls — placed BELOW the ticker ribbon */
-  .controls{position:fixed;top:48px;right:16px;z-index:20;display:flex;gap:8px}
-  .ctrl{height:42px;border-radius:11px;background:var(--panel);border:1px solid var(--line);color:var(--txt);
+  /* controls — glued just below the ticker ribbon, scroll away with the page */
+  .controls{position:absolute;top:48px;right:16px;z-index:20;display:flex;gap:8px}
+  .ctrl{height:42px;border-radius:11px;background:var(--panel2);border:1px solid var(--green2);color:var(--txt);
     cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.2s;backdrop-filter:blur(6px);
-    font-family:var(--mono);font-size:13px}
-  .ctrl:hover{border-color:var(--green2);transform:translateY(-2px)}
+    font-family:var(--mono);font-size:13px;box-shadow:0 2px 14px rgba(22,199,132,.18)}
+  .ctrl:hover{border-color:var(--green);transform:translateY(-2px);box-shadow:0 4px 18px rgba(22,199,132,.30)}
   .themebtn{width:42px}
   .themebtn svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
   html[data-theme="light"] .moon{display:none}
